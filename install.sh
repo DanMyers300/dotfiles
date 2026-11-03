@@ -13,6 +13,15 @@ ln -s $HOME/dotfiles/.bashrc $HOME/.bashrc
 . $HOME/.bashrc
 
 #
+# --- SSH --- #
+#
+if [ -e "$HOME/.ssh/config" ]; then
+  rm $HOME/.ssh/config
+fi
+
+ln -s $HOME/dotfiles/.ssh/config $HOME/.ssh/config
+
+#
 # --- Neovim --- #
 #
 
