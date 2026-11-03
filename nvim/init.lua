@@ -39,6 +39,12 @@ vim.o.list = true -- Show <tab> and trailing spaces.
 -- instead raise a dialog asking if you wish to save the current file(s). See `:h 'confirm'`
 vim.o.confirm = true
 
+-- Set tabs to expand to spaces and use 2 spaces
+vim.o.shiftwidth = 2
+vim.o.softtabstop = 1
+vim.o.expandtab = true
+vim.o.smarttab = true
+
 -- KEYMAPS
 --
 -- See `:h vim.keymap.set()`, `:h mapping`, `:h keycodes`
