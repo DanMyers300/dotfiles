@@ -9,7 +9,7 @@ if [ -e "$HOME/.bashrc" ]; then
 fi
 
 
-ln -s $HOME/dotfiles/.bashrc $HOME/.bashrc
+ln -s $HOME/dotfiles/bashrc $HOME/.bashrc
 . $HOME/.bashrc
 
 #
@@ -19,7 +19,7 @@ if [ -e "$HOME/.ssh/config" ]; then
   rm $HOME/.ssh/config
 fi
 
-ln -s $HOME/dotfiles/.ssh/config $HOME/.ssh/config
+ln -s $HOME/dotfiles/ssh/config $HOME/.ssh/config
 
 #
 # --- Neovim --- #
