@@ -16,3 +16,7 @@ git restore nvim/.config/nvim
 # Pacman
 stow --adopt -v -t / pacman
 git restore pacman/etc/pacman.conf
+
+# ssh
+stow --adopt ssh
+git restore ssh/
