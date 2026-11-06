@@ -20,3 +20,7 @@ sudo install -m 644 pacman/etc/pacman.conf /etc/pacman.conf
 mkdir -p ~/.ssh && chmod 700 ~/.ssh
 stow --adopt ssh
 git restore ssh
+
+# Ghostty
+stow --adopt ghostty
+git restore ghostty
