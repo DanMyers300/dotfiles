@@ -30,4 +30,5 @@ export PATH="$HOME/.local/bin:$PATH"
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias vi='nvim'
-alias stowreplace='stow --adopt "$@" && git -C ~/dotfiles restore .'
+alias stow_replace_single='stow --adopt "$@" && git -C ~/dotfiles restore .'
+alias stow_replace_all='stow --adopt */ && git -C ~/dotfiles restore .'
