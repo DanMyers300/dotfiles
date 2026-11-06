@@ -1,22 +1,22 @@
 #!/bin/sh
+set -e
+cd "$(dirname "$0")"
 
 # Bash
 stow --adopt bash
-git restore bash/.bashrc
+git restore bash
 
 # Neovim
-
-if ! command -v "nvim --help" > /dev/null 2>&1; then
-  sudo pacman -S neovim --noconfirm --needed
+if ! command -v nvim > /dev/null 2>&1; then
+  sudo pacman -S --needed --noconfirm neovim
 fi
-
 stow --adopt nvim
-git restore nvim/.config/nvim
+git restore nvim
 
-# Pacman
-stow --adopt -v -t / pacman
-git restore pacman/etc/pacman.conf
+# Pacman (copied, not symlinked)
+sudo install -m 644 pacman/etc/pacman.conf /etc/pacman.conf
 
 # ssh
+mkdir -p ~/.ssh && chmod 700 ~/.ssh
 stow --adopt ssh
-git restore ssh/
+git restore ssh
