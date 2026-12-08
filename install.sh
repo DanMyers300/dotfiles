@@ -21,6 +21,9 @@ mkdir -p ~/.ssh && chmod 700 ~/.ssh
 stow --adopt ssh
 git restore ssh
 
+# sshd (copied, not symlinked)
+sudo install -m 644 sshd/etc/ssh/sshd_config /etc/ssh/sshd_config
+
 # Ghostty
 stow --adopt ghostty
 git restore ghostty
