@@ -27,3 +27,8 @@ sudo install -m 644 sshd/etc/ssh/sshd_config /etc/ssh/sshd_config
 # Ghostty
 stow --adopt ghostty
 git restore ghostty
+
+# KDE Plasma (copied, not symlinked; run ./kde/kde.sh backup to update)
+if command -v plasmashell > /dev/null 2>&1; then
+  ./kde/kde.sh restore
+fi

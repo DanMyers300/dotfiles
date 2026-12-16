@@ -1,0 +1,8 @@
+[Session: saved at previous logout]
+clientId1=10153152141df000179687631800000013950014
+count=1
+discardCommand1[$e]=
+program1=firefox
+restartCommand1=/usr/lib/firefox/firefox,--sm-client-id,10153152141df000179687631800000013950014
+restartStyleHint1=0
+userId1=dan

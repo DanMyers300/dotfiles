@@ -1,0 +1,12 @@
+[General]
+ocrLanguages=afr
+
+[ImageSave]
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+translatedScreencastsFolder=Screencasts
+
+[ViewerWindow]
+3 screens: Height=570
+3 screens: Width=814
